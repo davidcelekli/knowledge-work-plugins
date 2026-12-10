@@ -22,6 +22,12 @@ Never draft two separate reminders to the same customer in one batch. Consolidat
 
 ---
 
+**The aging report does not know about disputes or agreed dates.**
+
+AR aging counts days from the invoice due date and nothing else. A customer who wrote in to say half the order arrived damaged, or whom the owner gave until next month, still shows as overdue there. Chasing them reads as if nobody read their email, and a firm notice on a disputed invoice can lose the customer over an amount that was never owed. Check the mail, the notes, open credit notes, and processor disputes before drafting (workflow step 3). A dispute is held with the evidence; an owner-agreed date replaces the due date; a customer's own promised date is shown to the owner, not acted on. With no inbox to check, say so in the summary.
+
+---
+
 **PayPal reminder send fails for customers without a PayPal account.**
 
 PayPal reminders only work if the customer has an active PayPal account. If PayPal returns a send error, fall back to queuing a mail draft and report the fallback: "PayPal send failed for [customer] — queued as [mail app] draft instead." Do not silently drop the reminder.
